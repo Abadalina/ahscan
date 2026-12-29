@@ -1,0 +1,29 @@
+# Credenciales
+.env
+*.pem
+*.key
+
+# Datos: históricos, bases de datos, cartera y perfiles de Discord
+*.csv
+*.csv.gz
+*.json
+*.sqlite*
+*.ultimo
+*.hash
+vps_subidos.txt
+datos/
+trader/
+perfiles/
+probar_api_muestras/
+probar_api_resultado.txt
+
+# Copias y temporales
+copia_*.lua
+*.antes_*
+*_antes_*
+*_anterior*
+copias_codigo/
+*.tmp
+*.lock
+*.log
+__pycache__/

@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: AHScan
+## Notes: Escanea la casa de subastas y guarda un histórico de precios para exportar a CSV.
+## Author: Abadalina
+## Version: 1.2.0
+## SavedVariables: AHScanDB
+
+AHScan_API.lua
+AHScan_Data.lua
+AHScan.lua
+AHScan_UI.lua

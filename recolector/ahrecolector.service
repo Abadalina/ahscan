@@ -1,0 +1,15 @@
+[Unit]
+Description=Recolector de subastas de WoW Forever (una pasada)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+# Cambia TU_USUARIO y la ruta si lo has puesto en otro sitio
+User=TU_USUARIO
+WorkingDirectory=/home/TU_USUARIO/ahscan-recolector
+ExecStart=/usr/bin/python3 /home/TU_USUARIO/ahscan-recolector/recolector.py
+# Avisos a Discord después de cada pasada (el "-" hace que un fallo aquí no marque error en el recolector)
+ExecStartPost=-/usr/bin/python3 /home/TU_USUARIO/ahscan-recolector/avisos.py
+TimeoutStartSec=900
+Nice=10

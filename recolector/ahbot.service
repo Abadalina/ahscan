@@ -1,0 +1,17 @@
+[Unit]
+Description=Bot de Discord de AHScan (/precio, /cartera, /chollos)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+# Cambia TU_USUARIO y la ruta si lo has puesto en otro sitio
+User=TU_USUARIO
+WorkingDirectory=/home/TU_USUARIO/ahscan-recolector
+ExecStart=/usr/bin/python3 /home/TU_USUARIO/ahscan-recolector/bot.py
+Restart=always
+RestartSec=30
+Nice=10
+
+[Install]
+WantedBy=multi-user.target
