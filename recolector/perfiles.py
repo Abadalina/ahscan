@@ -184,7 +184,7 @@ def track_quitar(c, iid):
 def _http(metodo, path, token, body=None):
     req = urllib.request.Request(API + path, method=metodo, data=json.dumps(body).encode() if body is not None else None,
                                  headers={"Authorization": f"Bot {token}", "Content-Type": "application/json",
-                                          "User-Agent": "DiscordBot (https://github.com/ahscan, 1.0)"})
+                                          "User-Agent": "DiscordBot (https://github.com/Abadalina/ahscan, 1.0)"})
     for intento in range(3):
         try:
             with urllib.request.urlopen(req, timeout=20) as r:

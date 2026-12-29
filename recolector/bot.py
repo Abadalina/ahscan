@@ -30,7 +30,7 @@ import cartera_datos as cd
 import perfiles as P
 
 API = "https://discord.com/api/v10"
-UA = "DiscordBot (https://github.com/ahscan, 1.0)"
+UA = "DiscordBot (https://github.com/Abadalina/ahscan, 1.0)"
 NOMBRES_EN = os.path.join(A.HERE, "nombres_en.csv")
 
 ITEM = {"type": 3, "name": "item", "description": "Nombre del objeto (en inglés o en español)", "required": True, "autocomplete": True}
